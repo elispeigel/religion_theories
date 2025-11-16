@@ -1,0 +1,107 @@
+## **A Framework for Comparative Analysis of Religious Studies Texts**
+
+### **Layer 1: Individual Text Mapping**
+For each text, create a profile addressing:
+- Core question or problem being addressed
+- Methodological approach and disciplinary lens
+- Key concepts or terminology introduced
+- Implicit assumptions about what "religion" is
+- Historical/intellectual context of writing
+- What the text makes visible and what it obscures
+
+### **Layer 2: Binary Comparison Structures**
+
+**Convergence Analysis**
+- Where do two texts unexpectedly align despite different approaches?
+- What shared blindspots might they have?
+- How do their combined insights exceed each individually?
+
+**Tension Analysis**
+- Where do fundamental disagreements lie?
+- Are they disagreeing about facts, methods, or premises?
+- Is the tension productive or irreconcilable?
+
+**Sequential Analysis**
+- If one text came after another, how does it respond?
+- What does it preserve, modify, or reject?
+- What new questions does the later text enable?
+
+### **Layer 3: Multi-Text Synthesis Patterns**
+
+**Triangulation Method**
+- Take any three texts
+- Map how each pair relates
+- Identify what only becomes visible from the third position
+
+**Cluster Formation**
+- Group texts by various criteria (method, era, subject, conclusion)
+- Analyze what patterns emerge within clusters
+- Examine what happens at cluster boundaries
+
+**Network Mapping**
+- Treat concepts as nodes
+- Map which texts connect which concepts
+- Identify bridge concepts that link disparate approaches
+
+### **Layer 4: Cross-Cutting Operations**
+
+**Transposition**
+- Take the method of one text
+- Apply it to the subject matter of another
+- Note what new insights or contradictions emerge
+
+**Genealogical Tracking**
+- Follow a single concept across multiple texts
+- Map its mutations and transformations
+- Identify moments of rupture or revolution
+
+**Shadow Reading**
+- For each text, identify what it cannot or does not address
+- Use other texts to illuminate these shadows
+- Build understanding from accumulated negatives
+
+### **Layer 5: Generative Techniques**
+
+**Forced Dialogue**
+- Stage imaginary conversations between authors
+- Push their logics to interact
+- Generate new questions from their exchange
+
+**Dimensional Analysis**
+- Create your own analytical dimensions
+- Plot texts along these dimensions
+- Examine outliers and clusters
+
+**Recursive Application**
+- Apply the framework to your own analysis
+- What assumptions are you making?
+- How would these authors analyze your synthesis?
+
+### **Layer 6: Original Theory Building**
+
+**Pattern Recognition**
+- What recurring patterns emerge across your comparisons?
+- What might these patterns indicate about religion itself?
+- What do they reveal about the study of religion?
+
+**Gap Identification**
+- What questions do none of these texts adequately address?
+- What combinations of approaches might fill these gaps?
+- What new methodologies might be needed?
+
+**Synthesis Construction**
+- Build provisional theories from your comparisons
+- Test them against additional texts
+- Refine through iterative analysis
+
+### **Documentation Structure**
+
+Create a living document that tracks:
+- Comparison matrices
+- Emerging patterns
+- Unexpected discoveries
+- Evolving hypotheses
+- Questions generated
+- Methodological innovations
+
+This framework is intentionally modular - you can enter at any layer, move between them freely, and adapt the structure as your analysis develops. The goal is to create a systematic yet flexible approach that allows original insights to emerge from rigorous comparison.
